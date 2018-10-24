@@ -9,3 +9,4 @@ Welcome to the rpa-navigator wiki!
 * [Navigate Should Have a Wait](https://github.com/marinoscar/rpa-navigator/wiki/Navigate-Should-Have-a-Wait)
 * [Parent Url Not In Use](https://github.com/marinoscar/rpa-navigator/wiki/Parent-Url-Not-In-Use)
 * [Proper Use Of Descriptions](https://github.com/marinoscar/rpa-navigator/wiki/Proper-Use-Of-Descriptions)
+* [Read And Write Stages Need To Check That Element Exists](https://github.com/marinoscar/rpa-navigator/wiki/Read-And-Write-Stages-Need-To-Check-That-Element-Exists)
