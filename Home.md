@@ -11,3 +11,4 @@ Welcome to the rpa-navigator wiki!
 * [Proper Use Of Descriptions](https://github.com/marinoscar/rpa-navigator/wiki/Proper-Use-Of-Descriptions)
 * [Read And Write Stages Need To Check That Element Exists](https://github.com/marinoscar/rpa-navigator/wiki/Read-And-Write-Stages-Need-To-Check-That-Element-Exists)
 * [Stage Count On Page](https://github.com/marinoscar/rpa-navigator/wiki/Stage-Count-On-Page)
+* [Wait Stage Should Throw Exception On Timeout](https://github.com/marinoscar/rpa-navigator/wiki/Wait-Stage-Should-Throw-Exception-On-Timeout)
