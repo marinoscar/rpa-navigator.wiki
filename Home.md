@@ -3,7 +3,7 @@ Welcome to the rpa-navigator wiki!
 You can download the current version from [here](https://luval.blob.core.windows.net/apps/rpa-navigator/publish/publish.htm) and click on Install. Once installed the application would check automatically for updates
 
 # Rules
-* [App Modeller Element Attribute Count](https://github.com/marinoscar/rpa-navigator/blob/master/code/luval.rpa.rules/AppModellerElementAttrCount.cs)
+* [App Modeller Element Attribute Count](https://github.com/marinoscar/rpa-navigator/wiki/App-Modeller-Element-Attribute-Count)
 * [Arbitrary Waits](https://github.com/marinoscar/rpa-navigator/wiki/Arbitrary-Waits)
 * [Data Item Not Initialized](https://github.com/marinoscar/rpa-navigator/wiki/Data-Item-Not-Initialized)
 * [Exception Recovery On Main Page](https://github.com/marinoscar/rpa-navigator/wiki/Exception-Recovery-On--Main-Page)
