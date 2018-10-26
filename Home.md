@@ -10,6 +10,7 @@ You can download the current version from [here](https://luval.blob.core.windows
 * [Global And Session Data Items On Main Page](https://github.com/marinoscar/rpa-navigator/wiki/Global-And-Session-Data-Items-On-Main-Page)
 * [Navigate Should Have a Wait](https://github.com/marinoscar/rpa-navigator/wiki/Navigate-Should-Have-a-Wait)
 * [No Business Logic In Object](https://github.com/marinoscar/rpa-navigator/wiki/No-Business-Logic-In-Object)
+* [No Default Name On Stages](https://github.com/marinoscar/rpa-navigator/wiki/No-Default-Name-On-Stages)
 * [Parent Url Not In Use](https://github.com/marinoscar/rpa-navigator/wiki/Parent-Url-Not-In-Use)
 * [Proper Use Of Descriptions](https://github.com/marinoscar/rpa-navigator/wiki/Proper-Use-Of-Descriptions)
 * [Read And Write Stages Need To Check That Element Exists](https://github.com/marinoscar/rpa-navigator/wiki/Read-And-Write-Stages-Need-To-Check-That-Element-Exists)
