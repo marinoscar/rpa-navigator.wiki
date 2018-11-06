@@ -5,6 +5,7 @@ You can download the current version from [here](https://luval.blob.core.windows
 # Rules
 * [App Modeller Element Attribute Count](https://github.com/marinoscar/rpa-navigator/wiki/App-Modeller-Element-Attribute-Count)
 * [Arbitrary Waits](https://github.com/marinoscar/rpa-navigator/wiki/Arbitrary-Waits)
+* [Data Items Are Inside Block Stage](https://github.com/marinoscar/rpa-navigator/wiki/Data-Items-Are-Inside-Block-Stage)
 * [Data Item Not Initialized](https://github.com/marinoscar/rpa-navigator/wiki/Data-Item-Not-Initialized)
 * [Exception Recovery On Main Page](https://github.com/marinoscar/rpa-navigator/wiki/Exception-Recovery-On--Main-Page)
 * [Global And Session Data Items On Main Page](https://github.com/marinoscar/rpa-navigator/wiki/Global-And-Session-Data-Items-On-Main-Page)
