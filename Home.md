@@ -9,6 +9,7 @@ You can download the current version from [here](https://luval.blob.core.windows
 * [Data Item Not Initialized](https://github.com/marinoscar/rpa-navigator/wiki/Data-Item-Not-Initialized)
 * [Exception Recovery On Main Page](https://github.com/marinoscar/rpa-navigator/wiki/Exception-Recovery-On--Main-Page)
 * [Global And Session Data Items On Main Page](https://github.com/marinoscar/rpa-navigator/wiki/Global-And-Session-Data-Items-On-Main-Page)
+* [Invasive Technique Being Used](https://github.com/marinoscar/rpa-navigator/wiki/Invasive-Technique-Being-Used)
 * [Navigate Should Have a Wait](https://github.com/marinoscar/rpa-navigator/wiki/Navigate-Should-Have-a-Wait)
 * [Navigate Actions Need To Check That Element Exist](https://github.com/marinoscar/rpa-navigator/wiki/Navigate-Actions-Need-To-Check-That-Element-Exist)
 * [No Business Logic In Object](https://github.com/marinoscar/rpa-navigator/wiki/No-Business-Logic-In-Object)
