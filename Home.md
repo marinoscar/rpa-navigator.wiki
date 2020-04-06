@@ -4,6 +4,8 @@ You can download the current version from [here](https://github.com/marinoscar/r
 
     luval.rpa.terminal.exe -s "/path/to/bp-release/release.bprelease" -o "path/to/excel/report.xlsx"
 
+The tool will run the rules and store the results in the excel file
+
 # Rules
 * [App Modeller Element Attribute Count](https://github.com/marinoscar/rpa-navigator/wiki/App-Modeller-Element-Attribute-Count)
 * [Arbitrary Waits](https://github.com/marinoscar/rpa-navigator/wiki/Arbitrary-Waits)
