@@ -1,6 +1,8 @@
 Welcome to the rpa-navigator wiki!
 # Installation
-You can download the current version from [here](https://luval.blob.core.windows.net/apps/rpa-navigator/publish/publish.htm) and click on Install. Once installed the application would check automatically for updates
+You can download the current version from [here](https://github.com/marinoscar/rpa-navigator/releases). Once downloaded you can run the code review by using the following commands
+
+    luval.rpa.terminal.exe -s "/path/to/bp-release/release.bprelease" -o "path/to/excel/report.xlsx"
 
 # Rules
 * [App Modeller Element Attribute Count](https://github.com/marinoscar/rpa-navigator/wiki/App-Modeller-Element-Attribute-Count)
